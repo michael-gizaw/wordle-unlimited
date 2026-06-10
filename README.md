@@ -1,0 +1,2 @@
+# wordle-unlimited
+just wordle
