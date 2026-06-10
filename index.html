@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Wordle Unlimited — The Daily Grid, All Day Long</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,600&family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+  <div class="dateline">
+    <span id="dateline-date"></span>
+    <span>Five letters</span>
+  </div>
+  <h1>WORDLE<span class="unlimited">— Unlimited Edition —</span></h1>
+  <p class="subhead">All the words fit to guess. A new puzzle whenever you please.</p>
+  <div class="scoreline">
+    <span><b id="statPlayed">0</b>Played</span>
+    <span><b id="statWinPct">0%</b>Win rate</span>
+    <span><b id="statStreak">0</b>Streak</span>
+    <span><b id="statBest">0</b>Best</span>
+  </div>
+</header>
+
+<main>
+  <div id="board" aria-label="Wordle board"></div>
+
+  <div class="newgame-bar">
+    <button class="btn" id="btnNew">Next Puzzle →</button>
+  </div>
+
+  <div id="keyboard"></div>
+</main>
+
+<footer>
+  <p class="colophon">
+    A fan-made, unlimited-play homage. Wordle was created by Josh Wardle and is owned and
+    published by <strong>The New York Times</strong> — all credit to the NYT for the original game.
+    Play the official daily puzzle at
+    <a href="https://www.nytimes.com/games/wordle" target="_blank" rel="noopener">nytimes.com/games/wordle</a>.
+  </p>
+</footer>
+
+<div id="toast"></div>
+
+<div id="overlay">
+  <div class="card">
+    <div class="kicker" id="cardKicker">Late Edition</div>
+    <h2 id="cardTitle">Splendid!</h2>
+    <p class="answer-line" id="cardAnswer"></p>
+    <div class="stats">
+      <div><b id="cPlayed">0</b>Played</div>
+      <div><b id="cWinPct">0%</b>Win&nbsp;rate</div>
+      <div><b id="cStreak">0</b>Streak</div>
+      <div><b id="cBest">0</b>Best</div>
+    </div>
+    <button class="btn" id="btnNext">New Puzzle</button>
+    <button class="btn ghost" id="btnClose">Close</button>
+  </div>
+</div>
+
+<script src="js/words.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
